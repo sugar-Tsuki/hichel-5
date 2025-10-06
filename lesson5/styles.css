@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+header {
+  background-color: rgb(103, 138, 214);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  padding-bottom: 20px;
+  gap: 10px;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+ul li a {
+  text-decoration: none;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 7px;
+}
+ul li a:hover {
+  background-color: rgb(64, 118, 227);
+}
+h1 {
+  margin: 0;
+  color: white;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(233, 239, 243);
+}
+
+#about {
+  width: 50%;
+
+  background-color: white;
+  margin-top: 40px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 10px;
+}
+
+#about ul {
+  display: flex;
+  flex-direction: column;
+}
+#about ul li::before {
+  content: "✓";
+  margin-right: 8px;
+  color: cadetblue;
+}
+#features {
+  width: 50%;
+  background-color: white;
+  margin-top: 40px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+}
+#features button {
+  text-decoration: none;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background-color: rgb(150, 147, 211);
+}
+
+#features button:hover {
+  background-color: rgb(66, 86, 139);
+}
+
+.highlight-box {
+  padding: 20px 10px;
+  background-color: rgb(228, 241, 245);
+  border-left: 5px solid rgb(47, 88, 172);
+  margin-bottom: 20px;
+}
+#contact {
+  width: 50%;
+
+  background-color: white;
+  margin-top: 40px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+
+  border-radius: 10px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0px;
+}
+input {
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+textarea {
+  height: 100px;
+  border-radius: 5px;
+}
+
+#contact button:hover {
+  background-color: rgb(66, 86, 139);
+}
+#contact button {
+  text-decoration: none;
+  color: white;
+  padding: 5px 9px;
+  border-radius: 10px;
+  background-color: rgb(150, 147, 211); }
